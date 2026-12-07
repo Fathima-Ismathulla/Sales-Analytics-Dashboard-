@@ -3,20 +3,20 @@ monthly sales analysis
 
 Dataset:
 
-Product ID
-Monthly Sales
-Revenue
-Profit
+Product ID,
+Monthly Sales,
+Revenue,
+Profit,
 
 Calculate:
 
-Total Revenue
-Average Revenue
-Highest Sales
-Lowest Sales
-Profit Percentage
-Best Selling Product
-Worst Selling Product
+Total Revenue,
+Average Revenue,
+Highest Sales,
+Lowest Sales,
+Profit Percentage,
+Best Selling Product,
+Worst Selling Product,
 
 Bonus
 
