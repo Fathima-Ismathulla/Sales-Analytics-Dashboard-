@@ -6,7 +6,7 @@ Dataset:
 Product ID,
 Monthly Sales,
 Revenue,
-Profit,
+Profit.
 
 Calculate:
 
@@ -16,7 +16,7 @@ Highest Sales,
 Lowest Sales,
 Profit Percentage,
 Best Selling Product,
-Worst Selling Product,
+Worst Selling Product.
 
 Bonus
 
